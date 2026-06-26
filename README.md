@@ -54,4 +54,4 @@ http://127.0.0.1:5000/
 
 
 
-if you are wanting to see what /movies does go to browser and search http://127.0.0.1:5000/movies
+if you are wanting to see what /movie does go to browser and search http://127.0.0.1:5000/movie

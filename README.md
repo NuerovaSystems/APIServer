@@ -40,17 +40,7 @@ Then—
 Nice 👌 let’s wire up the simplest Flask app so you can run a server again.
 In app.py, put this code:  
 -----------------------------
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-   return "Hello from your Flask server!"
-
-if __name__ == "__main__":
-    app.run(debug=True)
-
+Code inside app.py
 ----------------
 Save the file.
 Back in your terminal (with (venv) still showing), run:
@@ -61,3 +51,7 @@ python app.py
 You should see something like “* Running on http://127.0.0.1:5000”.
 Then in your browser, go to:
 http://127.0.0.1:5000/
+
+
+
+if you are wanting to see what /movies does go to browser and search http://127.0.0.1:5000/movies
